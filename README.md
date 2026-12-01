@@ -17,4 +17,4 @@ Defining and improving usability of my previous Caesar Cipher project.
 - Shares the shiftedMessage with the user.
 
 # Resources
-- Code inspired by Cracking Codes with Python: An Introduction to Building and Breaking Ciphers by Al Sweigart
+- Code inspired by Cracking Codes with Python: An Introduction to Building and Breaking Ciphers by Al Sweigart (https://www.nostarch.com/crackingcodes)
